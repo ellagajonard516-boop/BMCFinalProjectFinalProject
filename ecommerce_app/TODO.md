@@ -1,0 +1,4 @@
+- [x] Edit lib/screens/home_screen.dart to change asset path from 'assets/images/app_logo.png' to 'images/app_logo.png'
+- [x] Run flutter clean
+- [x] Run flutter pub get
+- [ ] Rebuild and test the Web app
